@@ -109,13 +109,6 @@
  -->
 <img
     src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
-    
-<div align="center">
-<h3 align="center" style="margin: 5px 10px;">📊 GITHUB STATS:</h3>
-
-[![](https://github-readme-stats.vercel.app/api?username=StebinGeorge&show_icons=true&theme=tokyonight&hide_border=true&locale=en)](https://github.com/StebinGeorge)
-[![](https://github-readme-streak-stats.herokuapp.com/?user=StebinGeorge&theme=material-palenight)](https://github.com/StebinGeorge)
-   [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=StebinGeorge&langs_count=8&theme=algolia&layout=compact) ](https://github.com/StebinGeorge)
 
 </div>
 
