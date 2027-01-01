@@ -17,63 +17,27 @@ Before BAT I built production machine learning systems: route optimisation for p
 
 This is the centre of my current work.
 
-<table>
-  <tr>
-    <td width="208"><img src="assets/tile-power-apps.svg" width="182" alt="Power Apps"></td>
-    <td>Canvas and model-driven apps that replace shared spreadsheets, paper forms and email requests.</td>
-  </tr>
-  <tr>
-    <td><img src="assets/tile-power-automate.svg" width="182" alt="Power Automate"></td>
-    <td>Approvals, notifications and data syncs in the cloud, plus desktop flows for systems that have no API.</td>
-  </tr>
-  <tr>
-    <td><img src="assets/tile-power-bi.svg" width="182" alt="Power BI"></td>
-    <td>Data models and reports that show what the apps and flows are collecting.</td>
-  </tr>
-  <tr>
-    <td><img src="assets/tile-copilot-studio.svg" width="182" alt="Copilot Studio"></td>
-    <td>Agents that answer questions from company content and hand actions over to a flow.</td>
-  </tr>
-  <tr>
-    <td><img src="assets/tile-dataverse.svg" width="182" alt="Dataverse"></td>
-    <td>Tables, relationships and security roles behind the apps, with SharePoint lists where they are enough.</td>
-  </tr>
-  <tr>
-    <td><img src="assets/tile-power-pages.svg" width="182" alt="Power Pages"></td>
-    <td>Web pages and forms on top of Dataverse for people who don't use the app.</td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/card-power-apps.svg" width="268" alt="Power Apps: canvas and model-driven apps that replace shared spreadsheets, paper forms and email requests.">
+  <img src="assets/card-power-automate.svg" width="268" alt="Power Automate: approvals, alerts and data syncs in the cloud, plus desktop flows for systems with no API.">
+  <img src="assets/card-power-bi.svg" width="268" alt="Power BI: data models and reports that show what the apps and flows are collecting.">
+  <img src="assets/card-copilot-studio.svg" width="268" alt="Copilot Studio: agents that answer questions from company content and hand actions over to a flow.">
+  <img src="assets/card-dataverse.svg" width="268" alt="Dataverse: tables, relationships and security roles behind the apps and flows.">
+  <img src="assets/card-power-pages.svg" width="268" alt="Power Pages: web pages and forms on top of Dataverse for people who don't use the app.">
+</p>
 
 ## Scripts and automation
 
-When a connector can't do the job, I write the missing piece.
+When a connector can't do the job, I write the missing piece. A few short examples of what that looks like:
 
-<table>
-  <tr>
-    <td width="208"><img src="assets/chip-power-fx.svg" height="34" alt="Power Fx"></td>
-    <td>App logic, form validation and data lookups inside Power Apps</td>
-  </tr>
-  <tr>
-    <td><img src="assets/chip-office-scripts.svg" height="34" alt="Office Scripts"></td>
-    <td>Excel steps that a flow can run on a schedule or when a file arrives</td>
-  </tr>
-  <tr>
-    <td><img src="assets/chip-powershell.svg" height="34" alt="PowerShell"></td>
-    <td>Microsoft 365 and SharePoint admin jobs, bulk list and permission updates, and moving or renaming files in volume</td>
-  </tr>
-  <tr>
-    <td><img src="assets/chip-python.svg" height="34" alt="Python"></td>
-    <td>APIs, web scraping, data cleaning and scheduled jobs</td>
-  </tr>
-  <tr>
-    <td><img src="assets/chip-dax.svg" height="34" alt="DAX"></td>
-    <td>Measures for Power BI reports, with Power Query to shape the data</td>
-  </tr>
-  <tr>
-    <td><img src="assets/chip-sql.svg" height="34" alt="SQL"></td>
-    <td>Queries and data checks behind the apps and reports</td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/code-power-fx.svg" width="404" alt="Power Fx for app logic and validation">
+  <img src="assets/code-office-scripts.svg" width="404" alt="Office Scripts for Excel steps a flow can run">
+  <img src="assets/code-powershell.svg" width="404" alt="PowerShell for SharePoint and Microsoft 365 admin">
+  <img src="assets/code-python.svg" width="404" alt="Python for APIs, scraping and data cleaning">
+  <img src="assets/code-dax.svg" width="404" alt="DAX for Power BI measures">
+  <img src="assets/code-sql.svg" width="404" alt="SQL for the queries behind apps and reports">
+</p>
 
 ## AI and language models
 
@@ -133,15 +97,15 @@ What I use them for: retrieval-augmented generation (RAG), embeddings and semant
 
 Built for employers and clients, so the code is private.
 
-| Project | What it does | Built with |
-| :-- | :-- | :-- |
-| **Route optimisation engine**<br>BNS Group | Plans 100+ daily pharmacy delivery routes across several depots, with time windows, priorities and vehicle capacity | Python, OR-Tools, TomTom API, Django REST |
-| **Market intelligence platform**<br>BNS Group | Scores pharmacies from NHS data so the sales team knows who to approach first | Django, pandas, PostgreSQL |
-| **Product monitoring scraper**<br>BNS Group | Watches the MHRA, BNF and EMC databases for product, licensing and compliance changes | Python, Scrapy, Celery, Redis |
-| **E-signing platform**<br>BNS Group | Handles document signing with OAuth2 sign-in and a full audit trail | Django REST, PostgreSQL, Docker |
-| **HR platform and applicant tracking**<br>Stag.AI | Covers recruitment, leave and attendance, with LLM-based CV parsing and candidate matching | Python, Django, React, FastAPI |
-| **Knowledge base chatbot**<br>Stag.AI | Answers staff questions from internal documents | LangChain, RAG, FastAPI, Pinecone |
-| **Customer service chatbot**<br>Luxsh Technologies | Cut customer response time by 60% | Python, Azure, Dialogflow, FastAPI |
+| Project | What it does |
+| :-- | :-- |
+| **Route optimisation engine**<br>BNS Group | Plans 100+ daily pharmacy delivery routes across several depots, with time windows, priorities and vehicle capacity<br><sub>Python, OR-Tools, TomTom API, Django REST</sub> |
+| **Market intelligence platform**<br>BNS Group | Scores pharmacies from NHS data so the sales team knows who to approach first<br><sub>Django, pandas, PostgreSQL</sub> |
+| **Product monitoring scraper**<br>BNS Group | Watches the MHRA, BNF and EMC databases for product, licensing and compliance changes<br><sub>Python, Scrapy, Celery, Redis</sub> |
+| **E-signing platform**<br>BNS Group | Handles document signing with OAuth2 sign-in and a full audit trail<br><sub>Django REST, PostgreSQL, Docker</sub> |
+| **HR platform and applicant tracking**<br>Stag.AI | Covers recruitment, leave and attendance, with LLM-based CV parsing and candidate matching<br><sub>Python, Django, React, FastAPI</sub> |
+| **Knowledge base chatbot**<br>Stag.AI | Answers staff questions from internal documents<br><sub>LangChain, RAG, FastAPI, Pinecone</sub> |
+| **Customer service chatbot**<br>Luxsh Technologies | Cut customer response time by 60%<br><sub>Python, Azure, Dialogflow, FastAPI</sub> |
 
 ## Open source
 

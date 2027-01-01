@@ -1,4 +1,4 @@
-"""Builds the README images: hero.svg, tile-*.svg, chip-*.svg and link-*.svg.
+"""Builds the README images: hero.svg, card-*.svg, code-*.svg, chip-*.svg and link-*.svg.
 
 Text is converted to outlines, so the images look the same on every device.
 Edit the lists below, then run from the repo root:
@@ -12,6 +12,7 @@ import re
 import tempfile
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
+from functools import lru_cache
 from html import escape
 from pathlib import Path
 
@@ -23,7 +24,15 @@ from fontTools.pens.transformPen import TransformPen
 
 NAME = ("Stebin", "George")
 ROLE = "D&A Associate Engineer at BAT"
-FOCUS = "Power Platform, scripting and applied AI"
+FOCUS = "Power Platform, scripting and applied AI"  # shown when animation is off
+
+# hero line that types itself: "I build ..."
+TYPED = [
+    "Power Apps that replace spreadsheets",
+    "flows that take over manual work",
+    "scripts where connectors run out",
+    "AI agents on company knowledge",
+]
 
 # hero flow: label, icon, tile colour, icon colour
 FLOW = [
@@ -34,29 +43,69 @@ FLOW = [
     ("Report", "powerbi", "#F2C811", "#17191D"),
 ]
 
-# file name: label, icon, tile colour, text colour
-TILES = {
-    "power-apps": ("Power Apps", "powerapps", "#8E3A8E", "#FFFFFF"),
-    "power-automate": ("Power Automate", "powerautomate", "#0066FF", "#FFFFFF"),
-    "power-bi": ("Power BI", "powerbi", "#F2C811", "#17191D"),
-    "copilot-studio": ("Copilot Studio", "@agent", "#0F7C74", "#FFFFFF"),
-    "dataverse": ("Dataverse", "dataverse", "#0A7A3B", "#FFFFFF"),
-    "power-pages": ("Power Pages", "powerpages", "#4B3FA8", "#FFFFFF"),
+# file name: label, icon, tile colour, icon colour, description
+CARDS = {
+    "power-apps": ("Power Apps", "powerapps", "#8E3A8E", "#FFFFFF",
+                   "Canvas and model-driven apps that replace shared spreadsheets, paper forms and email requests."),
+    "power-automate": ("Power Automate", "powerautomate", "#0066FF", "#FFFFFF",
+                       "Approvals, alerts and data syncs in the cloud, plus desktop flows for systems with no API."),
+    "power-bi": ("Power BI", "powerbi", "#F2C811", "#17191D",
+                 "Data models and reports that show what the apps and flows are collecting."),
+    "copilot-studio": ("Copilot Studio", "@agent", "#0F7C74", "#FFFFFF",
+                       "Agents that answer questions from company content and hand actions over to a flow."),
+    "dataverse": ("Dataverse", "dataverse", "#0A7A3B", "#FFFFFF",
+                  "Tables, relationships and security roles behind the apps and flows."),
+    "power-pages": ("Power Pages", "powerpages", "#4B3FA8", "#FFFFFF",
+                    "Web pages and forms on top of Dataverse for people who don't use the app."),
 }
+
+# file name: label, icon, icon colour, what I use it for, four lines of code
+CODE = {
+    "power-fx": ("Power Fx", "powerfx", "#D58BD9", "App logic and validation", [
+        'If(IsBlank(txtTitle.Text),',
+        '  Notify("Add a title", NotificationType.Error),',
+        '  Patch(Requests, Defaults(Requests),',
+        '        {Title: txtTitle.Text, Status: "New"}))',
+    ]),
+    "office-scripts": ("Office Scripts", "microsoftexcel", "#33C481", "Excel steps a flow can run", [
+        'function main(workbook: ExcelScript.Workbook) {',
+        '  const orders = workbook.getTable("Orders");',
+        '  return orders.getRowCount();',
+        '}',
+    ]),
+    "powershell": ("PowerShell", "powershell", "#5EA0FF", "SharePoint and Microsoft 365 admin", [
+        'Connect-PnPOnline -Url $site -Interactive',
+        'Get-PnPListItem -List "Requests" -PageSize 500 |',
+        '  Where-Object { $_["Status"] -eq "Closed" } |',
+        '  ForEach-Object { $_.FieldValues.Title }',
+    ]),
+    "python": ("Python", "python", "#FFD43B", "APIs, scraping and data cleaning", [
+        'df = pd.read_excel("orders.xlsx")',
+        'late = df[df["due"] < pd.Timestamp.today()]',
+        'late.to_csv("late_orders.csv", index=False)',
+        'print(f"{len(late)} late orders")',
+    ]),
+    "dax": ("DAX", "powerbi", "#F2C811", "Measures for Power BI", [
+        'Late % =',
+        'DIVIDE(',
+        '  CALCULATE([Orders], Orders[Status] = "Late"),',
+        '  [Orders])',
+    ]),
+    "sql": ("SQL", "@database", "#8FB8E8", "Queries behind apps and reports", [
+        'SELECT status, COUNT(*) AS requests',
+        'FROM dbo.Requests',
+        'GROUP BY status',
+        'ORDER BY requests DESC;',
+    ]),
+}
+KEYWORDS = {"function", "const", "return", "SELECT", "FROM", "GROUP", "ORDER", "BY", "AS", "DESC"}
 
 # file name: label, icon (None for text only), icon colour
 CHIPS = {
-    # scripts
-    "power-fx": ("Power Fx", "powerfx", "#D58BD9"),
-    "dax": ("DAX", "powerbi", "#F2C811"),
-    "office-scripts": ("Office Scripts", "microsoftexcel", "#33C481"),
-    "powershell": ("PowerShell", "powershell", "#5EA0FF"),
-    "python": ("Python", "python", "#FFD43B"),
-    "sql": ("SQL", "@database", "#8FB8E8"),
     # Microsoft AI
     "foundry": ("Microsoft Foundry", "microsoftazure", "#4DA3FF"),
     "copilot-studio": ("Copilot Studio", "@agent", "#3CC8BB"),
-    # agents and orchestration
+    # agents and retrieval
     "langchain": ("LangChain", "langchain", "#7FC8FF"),
     "langgraph": ("LangGraph", "langgraph", "#7FC8FF"),
     "langsmith": ("LangSmith", "langchain", "#7FC8FF"),
@@ -95,8 +144,8 @@ LINKS = {
 # ---------------------------------------------------------------- palette
 
 CHARCOAL, LINE = "#17191D", "#3B4048"
-CHIP, WHITE, GREY = "#22252B", "#F1F3EE", "#A9AFB8"
-LIME = "#C6F135"
+CHIP, WHITE, GREY, SOFT = "#22252B", "#F1F3EE", "#A9AFB8", "#C6CBD2"
+LIME, VIOLET, TEAL = "#C6F135", "#B9A5FF", "#6FD8C4"
 
 # ---------------------------------------------------------------- sources
 
@@ -106,6 +155,7 @@ FONT_BASE = "https://raw.githubusercontent.com/google/fonts/main/ofl/"
 FONTS = {
     "syne.ttf": FONT_BASE + "syne/Syne%5Bwght%5D.ttf",
     "inter.ttf": FONT_BASE + "inter/Inter%5Bopsz,wght%5D.ttf",
+    "mono.ttf": FONT_BASE + "jetbrainsmono/JetBrainsMono%5Bwght%5D.ttf",
 }
 # Simple Icons dropped the Microsoft, OpenAI and LinkedIn marks after v11.
 V11 = {
@@ -138,7 +188,7 @@ def fetch(name, url):
 
 def fetch_all():
     CACHE.mkdir(exist_ok=True)
-    names = {row[1] for group in (TILES, CHIPS, LINKS) for row in group.values()}
+    names = {row[1] for group in (CARDS, CODE, CHIPS, LINKS) for row in group.values()}
     names |= {row[1] for row in FLOW}
     jobs = dict(FONTS)
     for icon in names:
@@ -151,22 +201,46 @@ def fetch_all():
 
 # ---------------------------------------------------------------- drawing
 
-def text(value, x, y, size, weight, colour, font="inter"):
-    """Returns (svg path, width) for one line of text with its baseline at y."""
-    face = hb.Face(hb.Blob.from_file_path(str(CACHE / f"{font}.ttf")))
-    hb_font = hb.Font(face)
+@lru_cache(None)
+def face(font):
+    return hb.Face(hb.Blob.from_file_path(str(CACHE / f"{font}.ttf")))
+
+
+def shape(value, size, weight, font):
+    """Returns the shaped glyphs and the x position after each one, in pixels."""
+    hb_font = hb.Font(face(font))
     hb_font.set_variations({"wght": weight})
     buffer = hb.Buffer()
     buffer.add_str(value)
     buffer.guess_segment_properties()
     hb.shape(hb_font, buffer)
-    scale, cursor = size / face.upem, 0
-    pen = SVGPathPen(None, ntos=lambda n: f"{n:.2f}".rstrip("0").rstrip("."))
+    scale, cursor, glyphs, stops = size / face(font).upem, 0, [], [0.0]
     for info, pos in zip(buffer.glyph_infos, buffer.glyph_positions):
-        offset = x + (cursor + pos.x_offset) * scale
-        hb_font.draw_glyph_with_pen(info.codepoint, TransformPen(pen, (scale, 0, 0, -scale, offset, y)))
+        glyphs.append((info.codepoint, (cursor + pos.x_offset) * scale))
         cursor += pos.x_advance
-    return f'<path fill="{colour}" d="{pen.getCommands()}"/>', cursor * scale
+        stops.append(cursor * scale)
+    return hb_font, glyphs, stops, scale
+
+
+def text(value, x, y, size, weight, colour, font="inter"):
+    """Returns (svg path, width) for one line of text with its baseline at y."""
+    hb_font, glyphs, stops, scale = shape(value, size, weight, font)
+    pen = SVGPathPen(None, ntos=lambda n: f"{n:.2f}".rstrip("0").rstrip("."))
+    for glyph, offset in glyphs:
+        hb_font.draw_glyph_with_pen(glyph, TransformPen(pen, (scale, 0, 0, -scale, x + offset, y)))
+    return f'<path fill="{colour}" d="{pen.getCommands()}"/>', stops[-1]
+
+
+def wrap(value, size, weight, limit):
+    lines, line = [], ""
+    for word in value.split():
+        longer = f"{line} {word}".strip()
+        if line and shape(longer, size, weight, "inter")[2][-1] > limit:
+            lines.append(line)
+            line = word
+        else:
+            line = longer
+    return lines + [line]
 
 
 def icon(name, x, y, size, colour):
@@ -185,6 +259,11 @@ def save(name, width, height, title, body):
         encoding="utf-8", newline="\n")
 
 
+def panel(width, height):
+    return (f'<rect x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="12" '
+            f'fill="{CHARCOAL}" stroke="{LINE}"/>')
+
+
 def pill(name, label, glyph, fill, ink, glyph_ink, stroke=None, height=34):
     start = 36 if glyph else 13
     path, width = text(label, start, height / 2 + 5, 14, 600, ink)
@@ -196,29 +275,104 @@ def pill(name, label, glyph, fill, ink, glyph_ink, stroke=None, height=34):
     save(name, total, height, label, body + path)
 
 
-def tile(name, label, glyph, fill, ink):
-    body = f'<rect width="216" height="60" rx="10" fill="{fill}"/>' + icon(glyph, 17, 17, 26, ink)
-    save(name, 216, 60, label, body + text(label, 57, 36, 17.5, 650, ink)[0])
+def cards():
+    """Power Platform cards: three to a row on a desktop, one to a row on a phone."""
+    width, size = 268, 13.5
+    wrapped = {key: wrap(row[4], size, 450, width - 36) for key, row in CARDS.items()}
+    height = 84 + 19 * max(len(lines) for lines in wrapped.values())
+    for key, (label, glyph, fill, ink, description) in CARDS.items():
+        body = panel(width, height)
+        body += f'<rect x="18" y="18" width="40" height="40" rx="10" fill="{fill}"/>' + icon(glyph, 27, 27, 22, ink)
+        body += text(label, 70, 44, 17, 650, WHITE)[0]
+        for row, line in enumerate(wrapped[key]):
+            body += text(line, 18, 86 + 19 * row, size, 450, SOFT)[0]
+        save(f"card-{key}.svg", width, height, f"{label}: {description}", body)
+
+
+def code_line(line, x, y, size=12.5):
+    """Colours one line of code: strings, keywords and function names."""
+    step = shape("0", size, 450, "mono")[2][-1]
+    out, column = "", 0
+    for match in re.finditer(r'"[^"]*"|[A-Za-z_]\w*(?:-[A-Za-z]\w*)*|\s+|.', line):
+        token = match.group()
+        if token.startswith('"'):
+            colour = TEAL
+        elif token in KEYWORDS:
+            colour = VIOLET
+        elif "-" in token[1:] or line[match.end():match.end() + 1] == "(":
+            colour = LIME
+        else:
+            colour = "#D7DBE0"
+        if token.strip():
+            out += text(token, x + column * step, y, size, 450, colour, "mono")[0]
+        column += len(token)
+    return out
+
+
+def code_cards():
+    """Script cards: two to a row on a desktop, one to a row on a phone."""
+    width, height = 404, 152
+    for key, (label, glyph, colour, use, lines) in CODE.items():
+        assert len(lines) == 4 and max(map(len, lines)) <= 48, key
+        body = panel(width, height) + icon(glyph, 18, 14, 18, colour)
+        body += text(label, 46, 28, 15, 650, WHITE)[0]
+        use_width = shape(use, 12.5, 450, "inter")[2][-1]
+        body += text(use, width - 18 - use_width, 28, 12.5, 450, GREY)[0]
+        body += f'<path d="M1 46.5H{width - 1}" stroke="{LINE}"/>'
+        for row, line in enumerate(lines):
+            body += code_line(line, 18, 71 + 20 * row)
+        save(f"code-{key}.svg", width, height, f"{label}: {use}", body)
+
+
+def typed_line(x, y, size, limit):
+    """'I build ...' where the ending types itself, holds, and is deleted."""
+    prefix, prefix_width = text("I build ", x, y, size, 450, GREY)
+    start, slot = x + prefix_width, 4.0
+    total, caret, parts = slot * len(TYPED), [(0.0, 0.0)], [prefix]
+    for index, phrase in enumerate(TYPED):
+        path, width = text(phrase, start, y, size, 600, LIME)
+        assert start + width < limit, phrase
+        stops = shape(phrase, size, 600, "inter")[2]
+        count, begin = len(stops) - 1, index * slot
+        events = [(begin + 1.3 * k / count, stops[k]) for k in range(1, count + 1)]
+        events += [(begin + 3.2 + 0.5 * (count - k) / count, stops[k]) for k in range(count - 1, -1, -1)]
+        caret += events
+        times = ";".join(f"{t / total:.4f}" for t, _ in [(0, 0)] + events)
+        values = ";".join(f"{w + 1:.1f}" for _, w in [(0, -1)] + events)
+        parts.append(
+            f'<clipPath id="type{index}"><rect x="{start - 1:.1f}" y="{y - size}" height="{size * 1.5}" width="0">'
+            f'<animate attributeName="width" calcMode="discrete" dur="{total}s" repeatCount="indefinite" '
+            f'keyTimes="{times}" values="{values}"/></rect></clipPath><g clip-path="url(#type{index})">{path}</g>')
+    times = ";".join(f"{t / total:.4f}" for t, _ in caret)
+    values = ";".join(f"{start + w + 3:.1f}" for _, w in caret)
+    parts.append(
+        f'<rect class="caret" x="{start + 3:.1f}" y="{y - size * 0.82:.1f}" width="2.5" height="{size}" fill="{LIME}">'
+        f'<animate attributeName="x" calcMode="discrete" dur="{total}s" repeatCount="indefinite" '
+        f'keyTimes="{times}" values="{values}"/></rect>')
+    return "".join(parts)
 
 
 def hero():
     width, height, split = 880, 420, 566
-    left, node, gap, top = 44, 54, 45, 304
+    left, node, gap, top = 44, 54, 45, 306
     parts = [
         f'<defs><clipPath id="card"><rect width="{width}" height="{height}" rx="18"/></clipPath>'
         f'<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">'
         f'<circle cx="2" cy="2" r="1.1" fill="#2C3037"/></pattern></defs>'
         "<style>.pulse{stroke-dasharray:46 900;animation:run 5s linear infinite}"
         "@keyframes run{from{stroke-dashoffset:46}to{stroke-dashoffset:-560}}"
-        "@media (prefers-reduced-motion:reduce){.pulse{animation:none;opacity:0}}</style>"
+        ".caret{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}.still{display:none}"
+        "@media (prefers-reduced-motion:reduce){.pulse{animation:none;opacity:0}"
+        ".typed{display:none}.still{display:inline}}</style>"
         f'<g clip-path="url(#card)"><rect width="{width}" height="{height}" fill="{CHARCOAL}"/>'
         f'<rect width="{split}" height="{height}" fill="url(#grid)"/>'
         f'<rect x="{split}" width="{width - split}" height="{height}" fill="{LIME}"/>'
     ]
     parts.append(text(NAME[0], left - 3, 98, 80, 800, WHITE, "syne")[0])
     parts.append(text(NAME[1], left - 3, 174, 80, 800, WHITE, "syne")[0])
-    parts.append(text(ROLE, left, 236, 27, 650, WHITE)[0])
-    parts.append(text(FOCUS, left, 266, 19, 450, GREY)[0])
+    parts.append(text(ROLE, left, 234, 27, 650, WHITE)[0])
+    parts.append(f'<g class="typed">{typed_line(left, 270, 21, 548)}</g>')
+    parts.append(f'<g class="still">{text(FOCUS, left, 270, 21, 450, GREY)[0]}</g>')
 
     middle = top + node / 2
     line = f'M{left + node / 2} {middle}H{split}'
@@ -228,7 +382,7 @@ def hero():
         x = left + index * (node + gap)
         parts.append(f'<rect x="{x}" y="{top}" width="{node}" height="{node}" rx="12" fill="{fill}"/>')
         parts.append(icon(glyph, x + 14, top + 14, 26, ink))
-        label_width = text(label, 0, 0, 16, 550, GREY)[1]
+        label_width = shape(label, 16, 550, "inter")[2][-1]
         parts.append(text(label, x + (node - label_width) / 2, top + node + 26, 16, 550, GREY)[0])
 
     photo = base64.b64encode((HERE / "avatar.webp").read_bytes()).decode()
@@ -238,11 +392,13 @@ def hero():
 
 if __name__ == "__main__":
     fetch_all()
+    for old in HERE.glob("*.svg"):  # every svg here is generated by this script
+        old.unlink()
     hero()
-    for key, row in TILES.items():
-        tile(f"tile-{key}.svg", *row)
+    cards()
+    code_cards()
     for key, (label, glyph, colour) in CHIPS.items():
         pill(f"chip-{key}.svg", label, glyph, CHIP, WHITE, colour, LINE)
     for key, (label, glyph) in LINKS.items():
         pill(f"link-{key}.svg", label, glyph, LIME, CHARCOAL, CHARCOAL, height=38)
-    print(f"Built {1 + len(TILES) + len(CHIPS) + len(LINKS)} images in {HERE}")
+    print(f"Built {len(list(HERE.glob('*.svg')))} images in {HERE}")
