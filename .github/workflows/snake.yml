@@ -1,0 +1,38 @@
+name: Contribution snake
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # once a day
+  workflow_dispatch: # "Run workflow" button in the Actions tab
+  push:
+    branches: [main]
+
+permissions:
+  contents: write # needed to push the images to the output branch
+
+concurrency:
+  group: snake
+  cancel-in-progress: true
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Draw the snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?color_snake=#17191D&color_dots=#EBEDF0,#DDF59A,#C6F135,#8DB811,#56720A
+            dist/snake-dark.svg?color_snake=#F1F3EE&color_dots=#22252B,#4A5C12,#7C9A1A,#A5CC26,#C6F135
+
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: output
+          build_dir: dist
+          jekyll: false
+          commit_message: Update contribution snake
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

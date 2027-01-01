@@ -1,122 +1,197 @@
-<img
-    src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
-    <img align="right" src="https://profile-counter.glitch.me/StebinGeorge/count.svg">
-    <br>
-    
-<p align="center" >
-    <a href="https://git.io/typing-svg"><img
-        src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=100&size=25&pause=1000&color=5DF700&width=435&lines=Hello+Amigos+%2C+Nice+to+meet+U;I'm+Stebin+George;Data+Scientist+/+AI+Engineer"
-        alt="Typing SVG" /></a>
-  </p>
-  
-<!-- <h1 align="center">Hi 👋, I'm Stebin</h1>
-<h3 align="center">Passionate data scientist with a talent for transforming data into actionable insights that drive business success</h3> -->
-
-<!-- <p align="left"> <img src="https://komarev.com/ghpvc/?username=Stebin-17&label=Profile%20views&color=0e75b6&style=flat" alt="Stebin-17" /> </p> -->
-
-<img
-    src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
-    
-### <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px"> CONNECT WITH ME
-
 <p align="center">
-  <a href="https://linkedin.com/in/stebin-george" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/stebin-george" height="30" width="40" /></a>
-<a href="https://www.facebook.com/stebingeorge.taker" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/stebingeorge.taker" height="30" width="40" /></a>
-<a href="https://instagram.com/st_ebin_geo" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="st_ebin_geo" height="30" width="40" /></a>
-<a href="https://www.youtube.com/watch?v=e6UBLhVe9sE" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="https://youtu.be/e6ublhve9se" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/stebingeo17" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="https://www.hackerrank.com/stebingeo17" height="30" width="40" /></a>
+  <a href="https://stebin-17.github.io/Portfolio/"><img src="assets/hero.svg" width="100%" alt="Stebin George, D&amp;A Associate Engineer at BAT. Power Platform, scripting and applied AI."></a>
 </p>
 
-<img
-    src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
-
-### <picture><img src = "https://github.com/0xAbdulKhalid/0xAbdulKhalid/raw/main/assets/mdImages/about_me.gif" width = 50px></picture> **ABOUT ME**
-<img align="right" alt="Coding" width="400" src="https://miro.medium.com/max/1400/0*cPrF_XMe7U6atYgM.gif">
-
-- 🔭 I’m currently working on **AI Projects**
-
-- 🌱 I’m currently learning **Tensorflow, NLP, PyTorch**
-
-- 👯 I’m looking to collaborate on **Interesting Projects**
-
-- 💬 Ask me about **Data science,Machine Learning,Deep Learning,NLP,Research**
-
-- 📫 How to reach me **stebin@stag-ai.com**
-
-- 📄 Personal Portfolio **[Click Here](https://stebin-17.github.io/Portfolio/)**
-
-<img
-    src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
-
-<h3 align="center">LANGUAGES</h3>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/r-%23276DC3?style=for-the-badge&logo=r&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" />
-    
+  <a href="https://stebin-17.github.io/Portfolio/"><img src="assets/link-portfolio.svg" height="38" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/stebin-george"><img src="assets/link-linkedin.svg" height="38" alt="LinkedIn"></a>
+  <a href="mailto:stebin@stag-ai.com"><img src="assets/link-email.svg" height="38" alt="Email"></a>
+  <a href="https://www.hackerrank.com/stebingeo17"><img src="assets/link-hackerrank.svg" height="38" alt="HackerRank"></a>
 </p>
 
-<h3 align="center">DATABASES</h3>
+I'm a **Data & Analytics (D&A) Associate Engineer at BAT**, based in London. I build Power Apps, automate the work around them with Power Automate and scripts, and add AI where it saves people real time.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-     <img src="https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white" />
-    <img src="https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white" />
-    <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" />
+Before BAT I built production machine learning systems: route optimisation for pharmacy deliveries, RAG chatbots, and document processing. That background shapes how I approach low-code work, with clean data underneath, proper error handling, and something the next person can maintain.
+
+## Power Platform
+
+This is the centre of my current work.
+
+<table>
+  <tr>
+    <td width="208"><img src="assets/tile-power-apps.svg" width="182" alt="Power Apps"></td>
+    <td>Canvas and model-driven apps that replace shared spreadsheets, paper forms and email requests.</td>
+  </tr>
+  <tr>
+    <td><img src="assets/tile-power-automate.svg" width="182" alt="Power Automate"></td>
+    <td>Approvals, notifications and data syncs in the cloud, plus desktop flows for systems that have no API.</td>
+  </tr>
+  <tr>
+    <td><img src="assets/tile-power-bi.svg" width="182" alt="Power BI"></td>
+    <td>Data models and reports that show what the apps and flows are collecting.</td>
+  </tr>
+  <tr>
+    <td><img src="assets/tile-copilot-studio.svg" width="182" alt="Copilot Studio"></td>
+    <td>Agents that answer questions from company content and hand actions over to a flow.</td>
+  </tr>
+  <tr>
+    <td><img src="assets/tile-dataverse.svg" width="182" alt="Dataverse"></td>
+    <td>Tables, relationships and security roles behind the apps, with SharePoint lists where they are enough.</td>
+  </tr>
+  <tr>
+    <td><img src="assets/tile-power-pages.svg" width="182" alt="Power Pages"></td>
+    <td>Web pages and forms on top of Dataverse for people who don't use the app.</td>
+  </tr>
+</table>
+
+## Scripts and automation
+
+When a connector can't do the job, I write the missing piece.
+
+<table>
+  <tr>
+    <td width="208"><img src="assets/chip-power-fx.svg" height="34" alt="Power Fx"></td>
+    <td>App logic, form validation and data lookups inside Power Apps</td>
+  </tr>
+  <tr>
+    <td><img src="assets/chip-office-scripts.svg" height="34" alt="Office Scripts"></td>
+    <td>Excel steps that a flow can run on a schedule or when a file arrives</td>
+  </tr>
+  <tr>
+    <td><img src="assets/chip-powershell.svg" height="34" alt="PowerShell"></td>
+    <td>Microsoft 365 and SharePoint admin jobs, bulk list and permission updates, and moving or renaming files in volume</td>
+  </tr>
+  <tr>
+    <td><img src="assets/chip-python.svg" height="34" alt="Python"></td>
+    <td>APIs, web scraping, data cleaning and scheduled jobs</td>
+  </tr>
+  <tr>
+    <td><img src="assets/chip-dax.svg" height="34" alt="DAX"></td>
+    <td>Measures for Power BI reports, with Power Query to shape the data</td>
+  </tr>
+  <tr>
+    <td><img src="assets/chip-sql.svg" height="34" alt="SQL"></td>
+    <td>Queries and data checks behind the apps and reports</td>
+  </tr>
+</table>
+
+## AI and language models
+
+**Microsoft AI:** Foundry was previously called Azure AI Foundry
+
+<p>
+  <img src="assets/chip-foundry.svg" height="34" alt="Microsoft Foundry (Azure AI Foundry)">
+  <img src="assets/chip-copilot-studio.svg" height="34" alt="Copilot Studio">
 </p>
 
-<h3 align="center">ML/DL</h3>
-<p align="center">
-    <img src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white" />
-   <img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black" />
-  <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" />
-    <img src="https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white" />
-    <img src="https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white" />
-    <img src="https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white" /> 
-     <img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white" />
+**Agents and retrieval:** chains, graphs, tools and search
+
+<p>
+  <img src="assets/chip-langchain.svg" height="34" alt="LangChain">
+  <img src="assets/chip-langgraph.svg" height="34" alt="LangGraph">
+  <img src="assets/chip-langsmith.svg" height="34" alt="LangSmith">
+  <img src="assets/chip-llamaindex.svg" height="34" alt="LlamaIndex">
+  <img src="assets/chip-mcp.svg" height="34" alt="Model Context Protocol (MCP)">
+  <img src="assets/chip-pinecone.svg" height="34" alt="Pinecone">
 </p>
 
+**Local models:** running and fine-tuning
 
-<h3 align="center">DEPLOYMENT</h3>
-    <p align="center">
-     <img src="https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white" />
-     <img src="https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white" />
-    </p>
-
-<h3 align="center">IDEs/EDITORS</h3>
-<p align="center">
-     <img src="https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white" />
-     <img src="https://img.shields.io/badge/pycharm-143?style=for-the-badge&logo=pycharm&logoColor=black&color=black&labelColor=green" />
-     <img src="https://img.shields.io/badge/IntelliJIDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white" />
-     <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual%20studio&logoColor=white" />
-     <img src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
-     <img src="https://img.shields.io/badge/RStudio-4285F4?style=for-the-badge&logo=rstudio&logoColor=white" />
-     <img src="https://img.shields.io/badge/pycharm-143?style=for-the-badge&logo=pycharm&logoColor=black&color=black&labelColor=green" />
-     <img src="https://img.shields.io/badge/sublime_text-%23575757.svg?&style=for-the-badge&logo=sublime-text&logoColor=important" /> 
+<p>
+  <img src="assets/chip-ollama.svg" height="34" alt="Ollama">
+  <img src="assets/chip-lm-studio.svg" height="34" alt="LM Studio">
+  <img src="assets/chip-hugging-face.svg" height="34" alt="Hugging Face">
+  <img src="assets/chip-unsloth.svg" height="34" alt="Unsloth">
 </p>
 
+**Model families:** hosted and open-weight
 
-     
-
-<!-- <p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://hadoop.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_hadoop/apache_hadoop-icon.svg" alt="hadoop" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://hive.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_hive/apache_hive-icon.svg" alt="hive" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
- -->
-<img
-    src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
-
-</div>
-
-<p align="center">
-  <img  src="https://github.com/StebinGeorge/StebinGeorge/blob/output/github-contribution-grid-snake.gif"
-    alt="example" />
+<p>
+  <img src="assets/chip-gpt.svg" height="34" alt="GPT">
+  <img src="assets/chip-claude.svg" height="34" alt="Claude">
+  <img src="assets/chip-gemini.svg" height="34" alt="Gemini">
+  <img src="assets/chip-llama.svg" height="34" alt="Llama">
+  <img src="assets/chip-qwen.svg" height="34" alt="Qwen">
+  <img src="assets/chip-deepseek.svg" height="34" alt="DeepSeek">
+  <img src="assets/chip-mistral.svg" height="34" alt="Mistral">
+  <img src="assets/chip-phi.svg" height="34" alt="Phi">
+  <img src="assets/chip-gemma.svg" height="34" alt="Gemma">
 </p>
 
+**Machine learning:** training and computer vision
 
-<img
-    src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
+<p>
+  <img src="assets/chip-pytorch.svg" height="34" alt="PyTorch">
+  <img src="assets/chip-tensorflow.svg" height="34" alt="TensorFlow">
+  <img src="assets/chip-scikit-learn.svg" height="34" alt="scikit-learn">
+  <img src="assets/chip-opencv.svg" height="34" alt="OpenCV">
+</p>
+
+What I use them for: retrieval-augmented generation (RAG), embeddings and semantic search, agents that call tools, document extraction and classification, and LoRA fine-tuning.
+
+## Production work
+
+Built for employers and clients, so the code is private.
+
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| **Route optimisation engine**<br>BNS Group | Plans 100+ daily pharmacy delivery routes across several depots, with time windows, priorities and vehicle capacity | Python, OR-Tools, TomTom API, Django REST |
+| **Market intelligence platform**<br>BNS Group | Scores pharmacies from NHS data so the sales team knows who to approach first | Django, pandas, PostgreSQL |
+| **Product monitoring scraper**<br>BNS Group | Watches the MHRA, BNF and EMC databases for product, licensing and compliance changes | Python, Scrapy, Celery, Redis |
+| **E-signing platform**<br>BNS Group | Handles document signing with OAuth2 sign-in and a full audit trail | Django REST, PostgreSQL, Docker |
+| **HR platform and applicant tracking**<br>Stag.AI | Covers recruitment, leave and attendance, with LLM-based CV parsing and candidate matching | Python, Django, React, FastAPI |
+| **Knowledge base chatbot**<br>Stag.AI | Answers staff questions from internal documents | LangChain, RAG, FastAPI, Pinecone |
+| **Customer service chatbot**<br>Luxsh Technologies | Cut customer response time by 60% | Python, Azure, Dialogflow, FastAPI |
+
+## Open source
+
+| Repository | What it is |
+| :-- | :-- |
+| [Local_LLM](https://github.com/Stebin-17/Local_LLM) | Streamlit chatbot that runs Llama and DeepSeek models on your own machine through Ollama |
+| [Qwen_Fine_Tuning](https://github.com/Stebin-17/Qwen_Fine_Tuning) | Notebook that fine-tunes Qwen3 14B with LoRA and Unsloth |
+| [BERT_CHATBOT](https://github.com/Stebin-17/BERT_CHATBOT) | Question answering over PDFs, documents and web pages, with Django and React |
+| [Web automation](https://github.com/Stebin-17/WEB-AUTOMATION-USING-SELENIUM) | Python and Selenium scripts for repetitive browser tasks |
+| [Smarter Alexa with ChatGPT](https://github.com/Stebin-17/AIOT-SMARTER-ALEXA-WITH-CHATGPT) | Voice-controlled lighting that combines Alexa, ChatGPT and a microcontroller |
+| [Fire detector](https://github.com/Stebin-17/FIRE-DETECTOR-USING-YOLOv5-AURDINO) | YOLOv5 fire detection that sets off an Arduino alarm |
+| [Life expectancy prediction](https://github.com/Stebin-17/HACKVERSE) | Regression on WHO data, second place in a hackathon |
+
+[See all repositories](https://github.com/Stebin-17?tab=repositories)
+
+## Experience
+
+| Role | Company | Dates |
+| :-- | :-- | :-- |
+| **D&A Associate Engineer** | **BAT** | **Current** |
+| Senior ML Engineer | BNS Group | From February 2026 |
+| Lead ML Engineer | Stag.AI | From September 2023 |
+| Data Scientist and Cloud Specialist | Luxsh Technologies | August 2023 to December 2025 |
+| AIoT Intern | WIZnet India | January to May 2023 |
+
+**Education:** MSc Data Science, Christ University, Bengaluru (2021 to 2023). BSc Physics, Kannur University, Kerala (2018 to 2021).
+
+<details>
+<summary><b>Everything else in the toolbox</b></summary>
+<br>
+
+| Area | Tools |
+| :-- | :-- |
+| Languages | Python, R, SQL, Java, C, HTML |
+| Databases | PostgreSQL, MySQL, MariaDB, MongoDB, DynamoDB, Firebase |
+| Cloud and deployment | Azure, AWS, Google Cloud, Docker, Heroku, CI/CD |
+| Web and APIs | Django REST, FastAPI, Flask, Angular |
+| Data and charts | pandas, NumPy, SciPy, Matplotlib, Plotly |
+| Deep learning | PyTorch, TensorFlow, Keras |
+| Editors | VS Code, Visual Studio, PyCharm, IntelliJ IDEA, Jupyter, RStudio, Sublime Text |
+
+</details>
+
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/stebinbat/stebinbat/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/stebinbat/stebinbat/output/snake-light.svg" width="100%" alt="A snake eating its way through my GitHub contribution graph">
+</picture>
+
+## Get in touch
+
+Email me at [stebin@stag-ai.com](mailto:stebin@stag-ai.com) or message me on [LinkedIn](https://linkedin.com/in/stebin-george), especially about Power Platform, automation or practical uses of AI. I'm also on [Instagram](https://instagram.com/st_ebin_geo), [Facebook](https://www.facebook.com/stebingeorge.taker) and [YouTube](https://www.youtube.com/watch?v=e6UBLhVe9sE).
